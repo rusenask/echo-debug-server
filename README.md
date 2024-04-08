@@ -37,3 +37,9 @@ curl -X POST http://localhost:8888\?some\=query --data '{"json": "data"}'
   "form_values": null
 }
 ```
+
+To run on specific port:
+
+```
+PORT=8080 go run main.go
+```
