@@ -28,7 +28,7 @@ curl -X POST http://localhost:8888\?some\=query --data '{"json": "data"}'
     ],
     "Content-Type": [
       "application/x-www-form-urlencoded"
-    ],~~~~
+    ],
     "User-Agent": [
       "curl/7.68.0"
     ]
