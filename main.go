@@ -96,9 +96,11 @@ func main() {
 		} else {
 			log.Printf("[INFO] %s %s \n%s \n", respData.Method, respData.Path, respData.RawQuery, respData.Body)
 		}
-
-		w.WriteHeader(200)
+		
+	
+		w.Header().Set("Content-Type", "application/json")
 		w.Write(resp)
+		w.WriteHeader(200)
 	})
 
 	fmt.Printf("Server is running on http://localhost%s\n", port)
